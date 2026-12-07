@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #faf4e8; margin: 0; }
+header { background: #573722; color: white; padding: 20px 40px; }
+.meta { color: #f6e4cb; }
+main { padding: 20px 40px; }
+.card {
+  background: white;
+  padding: 20px;
+  border: 1px solid #ded3c5;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+h2 { color: #573722; }
+li + li { margin-top: 6px; }
+footer { text-align: center; color: #666; padding: 12px; }
